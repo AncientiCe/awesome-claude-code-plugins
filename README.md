@@ -109,6 +109,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [craftsman](./plugins/craftsman)
 - [rote](./plugins/rote)
 - [claude-session-tint](./plugins/claude-session-tint)
+- [palace-rs](https://github.com/AncientiCe/palace-rs) - Local-first memory for Claude Code: MCP server plus hooks that recall memory as you work. One Rust binary and one SQLite file, verbatim storage, hybrid BM25 + vector search, no LLM or API calls. MIT.
 
 ### AI & Speech
 - [speech-ai](https://github.com/fasuizu-br/speech-ai-examples) - Speech AI plugin with pronunciation assessment, text-to-speech, and speech-to-text. 8 MCP tools for language learning, accessibility, and voice applications.
